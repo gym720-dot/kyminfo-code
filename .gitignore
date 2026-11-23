@@ -5,3 +5,6 @@ tests/actual/
 tests/fixtures/too-large.png
 review/download-manifest.json
 .DS_Store
+
+office-approved/
+.dev.vars
